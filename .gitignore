@@ -1,0 +1,5 @@
+.env
+node_modules/
+
+# Permite armazenar apenas um template de variáveis de ambiente
+!.env.example
